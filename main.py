@@ -118,9 +118,9 @@ def main():
             # List the completed encounters here as (function, arguments)
             completed = [
                 (forest_attack, (health,)),
-                (hidden_trap, (health,)),
-                (hidden_pond, (health,)),
-                (ambush, (health,)),
+                # (hidden_trap, (health,)),
+                # (hidden_pond, (health,)),
+                # (ambush, (health,)),
                 (healing_herbs, (health,)),
                 # (rest_inn, (health, gold)),
                 # (training_session, (health, title)),
