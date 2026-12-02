@@ -124,7 +124,7 @@ def main():
                 (healing_herbs, (health,)),
                 # (rest_inn, (health, gold)),
                 # (training_session, (health, title)),
-                # (river_crossing, (health,)),
+                (river_crossing, (health,)),
                 # (mystical_potion, (health,)),
                 # (haunted_forest, (health,)),
             ]
