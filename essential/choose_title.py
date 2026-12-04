@@ -16,7 +16,7 @@ import random
 
 def choose_title():
     print("Choose Title")
-    titles = [
+    titles: list[str] = [
         "Knight",
         "Apprentice",
         "Mage",
@@ -26,5 +26,7 @@ def choose_title():
         "Necromancer",
         "Engineer"
     ]
-    return random.choice(titles)
+    choice = random.choice(titles) 
+    print(f"Your title is now {choice}.")
+    return choice
 
