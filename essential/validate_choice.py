@@ -13,13 +13,10 @@
 # ------------------------------------------------------------------------
 
 
-def validate_choice(prompt: str, choices: list[str]) -> int:
-    validInput: bool = False
-    choice: int
-    while True:
-        try:
-            choice = input(prompt)
-            assert choice in choices
-            return choice
-        except AssertionError:
-            print("Invalid input.")
+def validate_choice(prompt: str, choices: list[str]) -> str:
+    choice: str = input(prompt)
+    while choice not in choices:
+        print("Invalid input.")
+        choice = input(prompt)
+        
+    return choice
